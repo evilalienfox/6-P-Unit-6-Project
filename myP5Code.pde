@@ -1,7 +1,7 @@
 //🟢Setup Procedure - Runs Once to Set The Canvas
 void setup() {
     size(400, 400); 
-    background(200,220,220);
+    background(250, 243, 220);
 }
 
 
@@ -11,7 +11,20 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
+  //horse body bg 
+
+  fill(252, 73, 3, 0);
+  rect(00,00, 400, 180);
   
+
+//horsebody act
+ellipse(85,145,100,130);
+quad(136,110, 122, 190, 185, 280, 209, 144, );
+rotate(.39)
+ellipse( 300, 70, 125, 250)
+rotate(-.39)
+quad( 330, 173, 344, 202, 385, 200, 390,150, )
+
 
   
 
